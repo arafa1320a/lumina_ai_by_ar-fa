@@ -1,0 +1,12 @@
+{
+  "name": "Lumina AI",
+  "description": "Transform and decorate your photos with high-resolution AI transformations using natural language.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Image Editing",
+    "Real-time Preview",
+    "High-Res Export"
+  ]
+}
